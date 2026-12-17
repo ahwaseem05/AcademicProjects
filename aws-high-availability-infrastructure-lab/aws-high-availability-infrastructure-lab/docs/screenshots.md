@@ -1,0 +1,25 @@
+# Screenshot index
+
+Selected historical evidence; duplicate and redundant captures omitted. Some images are cropped to remove account-bearing headers. Review remaining resource identifiers before public publication.
+
+- [Vpc](../screenshots/01-networking/vpc.png)
+- [Internet Gateway](../screenshots/01-networking/internet-gateway.png)
+- [Public Routes](../screenshots/01-networking/public-routes.png)
+- [Private Routes](../screenshots/01-networking/private-routes.png)
+- [Subnet Associations](../screenshots/01-networking/subnet-associations.png)
+- [Ec2 Security Group](../screenshots/02-security-and-iam/ec2-security-group.png)
+- [Iam Policies](../screenshots/02-security-and-iam/iam-policies.png)
+- [Nginx Running](../screenshots/03-ec2-and-ami/nginx-running.png)
+- [Launch Template](../screenshots/03-ec2-and-ami/launch-template.png)
+- [Webpage](../screenshots/04-load-balancing/webpage.png)
+- [Healthy Targets](../screenshots/04-load-balancing/healthy-targets.png)
+- [Asg Targets](../screenshots/05-auto-scaling/asg-targets.png)
+- [Cpu Policy](../screenshots/05-auto-scaling/cpu-policy.png)
+- [Asg Metrics](../screenshots/05-auto-scaling/asg-metrics.png)
+- [Alarm Configuration](../screenshots/06-monitoring/alarm-configuration.png)
+- [Agent Installation](../screenshots/07-logging-and-s3/agent-installation.png)
+- [Agent Configuration](../screenshots/07-logging-and-s3/agent-configuration.png)
+- [Local Http Test](../screenshots/07-logging-and-s3/local-http-test.png)
+- [Log Streams](../screenshots/07-logging-and-s3/log-streams.png)
+- [Access Events](../screenshots/07-logging-and-s3/access-events.png)
+- [Exported Gzip](../screenshots/07-logging-and-s3/exported-gzip.png)

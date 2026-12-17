@@ -1,0 +1,3 @@
+# Cost optimization and cleanup
+
+The lab avoided a permanent NAT gateway and used temporary public builders to install packages. Scale ASG minimum and desired capacity to zero when not testing. Delete the ALB and unused interface endpoints, terminate standalone builders, and check for unattached EBS volumes and public IPv4 addresses. Keep AMIs and snapshots only as long as needed; snapshots, S3 objects, CloudWatch logs and alarms can still incur charges. Review Billing and Cost Explorer for actual charges. For full teardown, remove dependent resources before deleting the VPC. Exported logs can be retained or deleted according to your needs. No live account billing or cleanup state was independently verified.
